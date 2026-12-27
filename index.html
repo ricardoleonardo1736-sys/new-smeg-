@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="en">
+
 <head>
-<script
+    <script
     src="https://cdn.utmify.com.br/scripts/utms/latest.js"
     data-utmify-prevent-xcod-sck
     data-utmify-prevent-subids
@@ -10,1031 +11,262 @@
   ></script>
   <!-- END UTMIFY -->
   <script>
-  window.pixelId = "6b1a0356f14ed75389b1aacc";
+  window.pixelId = "69f3308425c7d3cc4f8da0a2";
   var a = document.createElement("script");
   a.setAttribute("async", "");
   a.setAttribute("defer", "");
   a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
   document.head.appendChild(a);
 </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Takealot | Processing Offer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --tk-blue: #0B79BF;
+            --tk-dark: #101b32;
+            --tk-grey: #4C4C4E;
+            --glass: rgba(0, 0, 0, 0.03);
+            --premium-gradient: linear-gradient(135deg, #0b79bf 0%, #064d7a 100%);
+        }
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Checkout - Russell Hobbs 3-Piece Appliance Bundle</title>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
 
-<style>
-:root{
-  --checkout-surface:#f6f7f8;
-  --checkout-border:#e5e7eb;
-  --checkout-muted:#555;
-  --checkout-radius:8px;
-  --checkout-padding:clamp(16px, 4vw, 32px);
-}
-*, *::before, *::after{ box-sizing:border-box; }
-html{
-  width:100%;
-  max-width:100%;
-  overflow-x:hidden;
-  -webkit-text-size-adjust:100%;
-}
-body{
-  margin:0;
-  width:100%;
-  max-width:100%;
-  overflow-x:hidden;
-  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
-  background:var(--checkout-surface);
-  color:#111;
-}
-input, select, textarea, button{ max-width:100%; }
+        body {
+            background: radial-gradient(ellipse at top, #fff, #eaf1f8);
+            min-height: 100vh;
+            padding: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: var(--tk-dark);
+            position: relative;
+        }
 
-/* TOPBAR COM LOGO */
-.topbar{
-  height:56px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  border-bottom:1px solid #eee;
-  position:sticky;
-  top:0;
-  background:#fff;
-  z-index:1000;
-}
-.logo-img{
-  height:28px;
-}
 
-.checkout{
-  max-width:880px;
-  margin-inline:auto;
-  padding:clamp(16px, 4vw, 32px) clamp(12px, 3vw, 24px) 40px;
-}
-.checkout-panel{
-  padding:var(--checkout-padding);
-  border:1px solid var(--checkout-border);
-  border-radius:var(--checkout-radius);
-  background:#fff;
-}
-.checkout h2{
-  margin:0 0 20px;
-  padding-bottom:16px;
-  border-bottom:1px solid var(--checkout-border);
-  font-size:22px;
-  font-weight:800;
-  line-height:1.25;
-}
+        .container {
+            width: min(100%, 440px);
+            text-align: center;
+            padding: 28px clamp(14px, 5vw, 26px);
+            background: white;
+            border: 1px solid #dfe8f2;
+            border-radius: 24px;
+            box-shadow: 0 16px 48px #12385414;
+        }
+        .logo-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            margin-bottom: 18px;
+        }
+        .logo-wrapper img { width: 138px; }
+        .logo-wrapper svg { width: 42px; border-radius: 4px; }
+        .promo-badge {
+            display: inline-block;
+            padding: 7px 14px;
+            background: #effdf5;
+            border: 1px solid #acf2c7;
+            border-radius: 24px;
+            color: #106736;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        h1 { font-size: 1.55rem; letter-spacing: -.7px; margin: 16px 0 10px; }
+        p { color: #50607a; font-size: .9rem; line-height: 1.55; }
+        section {
+            margin-top: 20px;
+            background: #f7f9fc;
+            border: 1px solid #dfe8f2;
+            border-radius: 14px;
+            padding: clamp(10px, 3.5vw, 16px);
+        }
+        h2 { font-size: 1rem; margin: 3px 0 14px; }
+        .regions { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+        button {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+            background: white;
+            color: inherit;
+            min-height: 44px;
+            border: 1px solid #c5d5e8;
+            border-radius: 10px;
+            font-weight: 600;
+            padding: 6px clamp(7px, 2.5vw, 12px);
+            cursor: pointer;
+        }
+        button::after { content: '›'; color: #6685a9; font-size: 16px; }
+        button:hover, button:focus-visible, button.selected {
+            background: #edf7ff;
+            color: #065b92;
+            border-color: var(--tk-blue);
+        }
+        .regions button:nth-last-child(-n+2) { grid-column: 1 / -1; justify-content: center; }
+        #outside { color: #50607a; }
+        #outside::after { content: none; }
+        #status { font-size: .82rem; margin-top: 15px; }
+        .progress-container { margin-top: 16px; border-radius: 8px; overflow: hidden; background: #e3edf7; }
+        .progress-bar { height: 6px; background: var(--premium-gradient); animation: fill 5s linear; }
+        @keyframes fill { from { width: 0; } to { width: 100%; } }
+        @media (max-width: 355px) { .regions { grid-template-columns: 1fr; } }
+        @media (prefers-reduced-motion: reduce) { .progress-bar { animation: none; } }
 
-.type-tabs{ display:flex; margin-bottom:20px; }
-.tab{
-  min-height:44px;padding:0 18px;border-radius:var(--checkout-radius);
-  border:1px solid #1a73e8;background:#eaf3ff;
-  font-weight:700;color:#1a73e8;
-}
-
-.delivery-fields{ display:grid; gap:16px; }
-.field{ min-width:0; }
-.field label{ font-size:13px;font-weight:600;color:var(--checkout-muted);display:block;margin-bottom:6px; }
-.field input{
-  width:100%;min-height:44px;border:1px solid #ccd1d7;border-radius:6px;
-  font:inherit;padding:8px 12px;background:#fff;color:inherit;
-}
-.field input[readonly]{ cursor:pointer;background:#fafafa; }
-.address-search p{ margin:6px 0 0;color:var(--checkout-muted);font-size:13px; }
-.address-search p:empty{ display:none; }
-.address-suggestions{ margin:6px 0 0;padding:0;list-style:none;border:1px solid var(--checkout-border);border-radius:6px; }
-.address-suggestions li + li{ border-top:1px solid var(--checkout-border); }
-.address-suggestions button{
-  width:100%;padding:10px 12px;border:0;background:transparent;
-  color:inherit;font:inherit;text-align:left;cursor:pointer;
-}
-.address-suggestions button:hover{ background:#f4f9ff; }
-.checkout :is(input, button):focus-visible{
-  outline:2px solid #0b6ecb;
-  outline-offset:2px;
-}
-
-.save-btn{
-  margin-top:24px;width:100%;min-height:48px;
-  border-radius:999px;border:none;
-  background:#0b6ecb;color:white;
-  font-size:16px;font-weight:800;
-  cursor:pointer;
-}
-.save-btn.loading{ opacity:.8; pointer-events:none; }
-.save-btn.saved{ background:#2ecc71; }
-
-#orderReview{
-  display:none;
-  margin-top:20px;
-  scroll-margin-top:72px;
-}
-.review-delivery{ display:grid; gap:16px; line-height:1.5; }
-.review-delivery__block{ min-width:0; overflow-wrap:anywhere; }
-.review-delivery__label{ display:block;margin-bottom:6px;font-size:14px; }
-.review-delivery__detail{ color:var(--checkout-muted);font-size:14px; }
-.review-delivery__badge{
-  display:inline-block;padding:3px 8px;border-radius:6px;background:#eee;
-  font-size:12px;font-weight:700;
-}
-#orName{ margin-top:6px;font-weight:700; }
-.review-items, .payment-options, .payment-action{
-  margin-top:20px;
-  padding-top:20px;
-  border-top:1px solid var(--checkout-border);
-}
-.review-items__heading{ margin:0 0 12px;font-size:14px;color:var(--checkout-muted); }
-.payment-action > p{ margin:10px 0 0;text-align:center;color:var(--checkout-muted);font-size:13px; }
-#paymentError{ color:#9c2525; }
-#paymentError:empty{ display:none; }
-
-/* BOTÃO FINAL */
-.complete-btn{
-  width:100%;
-  min-height:50px;
-  padding:10px 16px;
-  border-radius:999px;
-  border:none;
-  background:#00a651;
-  color:white;
-  font-size:16px;
-  font-weight:900;
-  cursor:pointer;
-  display:none;
-}
-.complete-btn:active{
-  transform: scale(0.98);
-}
-
-/* Province modal */
-.province-modal{
-  position:fixed;inset:0;
-  background:rgba(0,0,0,.4);
-  display:none;z-index:3000;
-}
-.province-modal.is-open{ display:block; }
-
-.province-sheet{
-  position:absolute;left:0;right:0;bottom:0;
-  background:#fff;border-radius:16px 16px 0 0;
-  max-height:80vh;overflow:auto;
-  width:min(100%, 520px);margin-inline:auto;
-}
-.province-head{
-  text-align:center;font-size:18px;
-  font-weight:800;padding:14px;
-  border-bottom:1px solid #eee;
-}
-.province-item{
-  padding:16px;border-bottom:1px solid #eee;
-  font-size:16px;cursor:pointer;
-}
-.province-item:active{ background:#f2f2f2; }
-
-.product-summary{
-  display:flex;gap:12px;align-items:center;
-  border:1px solid var(--checkout-border);border-radius:var(--checkout-radius);
-  padding:clamp(10px, 2vw, 16px);margin-bottom:20px;background:#fafafa;
-}
-.review-items .product-summary{ margin-bottom:0; }
-.product-summary img{
-  width:68px;height:68px;object-fit:contain;background:#fff;
-  border-radius:8px;border:1px solid #eee;flex:0 0 auto;
-}
-.product-summary__info{ flex:1;min-width:0; }
-.product-summary__name{ font-size:15px;font-weight:700;color:#111;line-height:1.4; }
-.product-summary__meta{
-  display:block;
-  margin-top:6px;font-size:12px;font-weight:600;color:#555;
-}
-
-/* PAYMENT OPTIONS */
-.payment-options h3{
-  margin:0 0 6px;
-  font-size:18px;
-}
-.payment-options__intro{
-  margin:0 0 12px;
-  color:#666;
-  font-size:13px;
-  line-height:1.4;
-}
-.payment-option{
-  display:flex;
-  align-items:flex-start;
-  gap:12px;
-  padding:14px;
-  margin-top:10px;
-  border:1px solid #d8dce1;
-  border-radius:var(--checkout-radius);
-  background:#fff;
-  cursor:pointer;
-  transition:border-color .15s, background .15s;
-}
-.payment-option.is-selected{
-  border-color:#0b6ecb;
-  background:#f4f9ff;
-}
-.payment-option input{
-  width:20px;
-  height:20px;
-  margin:1px 0 0;
-  accent-color:#0b6ecb;
-  flex:0 0 auto;
-}
-.payment-option__content{
-  flex:1;
-  min-width:0;
-}
-.payment-option__top{
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:space-between;
-  gap:4px 12px;
-  font-size:15px;
-  font-weight:800;
-}
-.payment-option__price{
-  color:#0b6ecb;
-  overflow-wrap:anywhere;
-  font-variant-numeric:tabular-nums;
-}
-.payment-option__description{
-  display:block;
-  margin-top:5px;
-  color:#666;
-  font-size:13px;
-  line-height:1.4;
-}
-.payment-balance{
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:space-between;
-  gap:12px;
-  margin-top:8px;
-  padding-top:8px;
-  border-top:1px solid #dbe9f7;
-  color:#333;
-  font-size:13px;
-  font-weight:700;
-}
-.payment-note{
-  margin:10px 2px 0;
-  color:#666;
-  font-size:12px;
-  line-height:1.4;
-}
-.order-quantity, .order-total{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:12px;
-  margin-top:16px;
-  font-weight:700;
-}
-.quantity-stepper{
-  display:grid;
-  grid-template-columns:44px 56px 44px;
-  align-items:stretch;
-  border:1px solid #ccd1d7;
-  border-radius:var(--checkout-radius);
-  background:#fff;
-}
-.quantity-stepper button{
-  min-height:44px;
-  border:0;
-  background:#eaf3ff;
-  color:#0b6ecb;
-  font:inherit;
-  font-size:20px;
-  cursor:pointer;
-}
-.quantity-stepper button:first-child{ border-radius:7px 0 0 7px; }
-.quantity-stepper button:last-child{ border-radius:0 7px 7px 0; }
-.quantity-stepper button:disabled{ background:#f6f7f8;color:#676d75;cursor:default; }
-.quantity-stepper input{
-  width:100%;
-  padding:0 4px;
-  border:0;
-  border-inline:1px solid #ccd1d7;
-  font:inherit;
-  text-align:center;
-  appearance:textfield;
-}
-.quantity-stepper input::-webkit-inner-spin-button,
-.quantity-stepper input::-webkit-outer-spin-button{
-  appearance:none;
-  margin:0;
-}
-.order-total{
-  padding:12px 14px;
-  background:var(--checkout-surface);
-  border:1px solid var(--checkout-border);
-  border-radius:var(--checkout-radius);
-}
-#orderTotal{ font-size:18px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere; }
-@media (min-width:640px){
-  .delivery-fields{ grid-template-columns:repeat(2, minmax(0, 1fr)); }
-  .field--wide{ grid-column:1 / -1; }
-  .review-delivery{ grid-template-columns:repeat(2, minmax(0, 1fr));gap:16px 24px; }
-  .review-delivery__block--wide{ grid-column:1 / -1; }
-}
-@media (max-width:380px){
-  .product-summary img{ width:54px;height:54px; }
-  .payment-option{ gap:8px;padding:12px; }
-}
-@media (max-width:639px){
-  .topbar{ height:48px; }
-  .logo-img{ height:23px; }
-  .checkout{ padding:8px 8px 24px; }
-  .checkout-panel{ padding:14px 12px; border-radius:7px; }
-  .checkout h2{ margin-bottom:13px;padding-bottom:11px;font-size:19px; }
-  .product-summary{ gap:9px;padding:8px;margin-bottom:12px; }
-  .product-summary img{ width:58px;height:58px; }
-  .product-summary__name{ font-size:13px;line-height:1.25; }
-  .product-summary__meta{ margin-top:3px;font-size:11px; }
-  .type-tabs{ margin-bottom:12px; }
-  .tab{ min-height:38px;padding-inline:14px;font-size:13px; }
-  .delivery-fields{ gap:10px; }
-  .field label{ margin-bottom:4px;font-size:12px; }
-  .field{ width:100%;scroll-margin-top:62px; }
-  .field input{
-    width:100%;
-    min-width:0;
-    min-height:42px;
-    padding:7px 10px;
-    font-size:16px;
-  }
-  .save-btn{ margin-top:16px;min-height:44px;font-size:14px; }
-  #orderReview{ margin-top:12px; }
-  .review-delivery{ gap:10px;line-height:1.35; }
-  .review-delivery__label{ margin-bottom:3px;font-size:13px; }
-  .review-delivery__detail{ font-size:12px; }
-  .review-items,.payment-options,.payment-action{ margin-top:14px;padding-top:14px; }
-  .review-items__heading{ margin-bottom:8px;font-size:12px; }
-  .order-quantity,.order-total{ margin-top:11px;font-size:13px; }
-  .quantity-stepper{ grid-template-columns:38px 48px 38px; }
-  .quantity-stepper button{ min-height:38px; }
-  .quantity-stepper input{ font-size:16px; }
-  .order-total{ padding:9px 11px; }
-  #orderTotal{ font-size:16px; }
-  .payment-options h3{ font-size:16px; }
-  .payment-options__intro{ margin-bottom:8px;font-size:12px; }
-  .payment-option{ gap:8px;padding:10px;margin-top:7px; }
-  .payment-option__top{ font-size:13px; }
-  .payment-option__description,.payment-balance{ font-size:11px; }
-  .complete-btn{ min-height:46px;font-size:14px; }
-}
-#splitOffer{position:fixed;inset:0;margin:auto;padding:0;border:0;border-radius:10px;width:min(426px,96vw);max-height:94dvh;background:white;color:#344662;font:13px/1.4 Arial,sans-serif;box-shadow:0 14px 50px #0003}
-#splitOffer::backdrop{background:#07183199}
-#splitOffer header{background:linear-gradient(115deg,#096fc6,#094f96);color:white;padding:16px 15px}
-#splitOffer.finalOffer header{background:linear-gradient(115deg,#bc1c1c,#7f1d1d)}
-#splitOffer.finalOffer mark{color:#861818;max-width:calc(100% - 50px)}
-#splitOffer mark{display:inline-block;background:#ffef92;color:#85470d;padding:3px 9px;border-radius:20px;font:bold 11px Arial;letter-spacing:.4px}
-#splitOffer h2{font:bold 18px Arial;margin:9px 0 6px;color:white}
-#splitOffer button{border:none;cursor:pointer;font-weight:bold}
-#splitClose{position:absolute;top:9px;right:10px;background:#ffffff40;color:white;width:30px;height:30px;border-radius:50%;font-size:20px}
-.splitBody{padding:18px 15px 22px}
-.splitProduct,.splitRow{display:flex;align-items:center;gap:12px}
-.splitProduct{padding:10px 12px;background:#f7f9fb;border:1px solid #dfe7f3;border-radius:10px;color:#17253a}
-.splitProduct img{width:52px;height:52px;object-fit:contain;border-radius:6px;background:white}
-.splitProduct small,.splitBody p:before{color:#00a63b;font-weight:bold}
-.splitProduct small,.splitRow small{display:block}
-.splitPrices{margin:14px 0;padding:5px 14px;background:#effdf4;border:1px solid #13b958;border-radius:12px}
-.splitRow{justify-content:space-between;padding:9px 0}
-.splitRow:nth-child(2){border-block:1px dashed #aff1c6;color:#087f32;font-size:14px}
-.splitRow:nth-child(2) strong{font-size:20px}
-.splitRow small{font-size:11px}
-.splitBody p{margin:6px 0;font-size:12px}
-.splitBody p:before{content:"✓ ";font-size:14px}
-.splitTip{padding:9px;margin:13px 0;background:#eff6ff;border:1px solid #bfd8ff;border-radius:8px;color:#143699;font-size:12px}
-#splitPay,#splitFull{display:block;width:100%;text-align:center}
-#splitPay{background:#13a449;color:white;border-radius:28px;padding:16px 6px;font-size:16px;box-shadow:0 6px 16px #09893838}
-#splitFull{margin-top:18px;color:#0068df;background:none;text-decoration:underline}
-</style>
+        .loading { padding-block: 40px; max-width: 420px; border-radius: 32px; }
+        .loading svg { display: none; }
+        .loading img {
+            width: 208px; padding: 24px; border-radius: 24px;
+            box-shadow: 0 10px 40px #0b79bf26;
+        }
+        .loading .logo-wrapper { margin-bottom: 32px; }
+        .loading .promo-badge { background: #ed352b; color: white; border: none; }
+        .loading .promo-badge span { display: none; }
+        .loading .progress-container { margin-top: 36px; }
+        .loading .progress-bar { height: 8px; }
+        .loading #status { color: var(--tk-blue); font-weight: 600; letter-spacing: 1px; text-transform: uppercase; }
+        @media (prefers-reduced-motion: no-preference) {
+            .loading img { animation: float 3s ease-in-out infinite; }
+        }
+        @keyframes float { 50% { transform: translateY(-8px); } }
+        form { margin-top: 14px; text-align: left; font-size: .9rem; }
+        input, form button { width: 100%; padding: 10px; margin-top: 8px; border-radius: 10px; border: 1px solid #c5d5e8; font-size: 16px; }
+        form button { background: var(--tk-blue); color: white; justify-content: center; }
+        form button::after { content: none; }
+        #delivery-notice {
+            margin-top: 12px;
+            padding: 12px;
+            background: #fff1f2;
+            border: 1px solid #fecaca;
+            border-radius: 10px;
+            color: #b91c1c;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+        #delivery-notice a {
+            display: block;
+            margin-top: 7px;
+            color: #006bcc;
+            font-weight: 600;
+            text-decoration: underline;
+        }
+    </style>
 </head>
-
 <body>
-  <script src="https://trackerflow.online/c.js" data-key="tfk_WZI9kmYt2L9WWRmnX3uhOYCH" data-turnstile="0x4AAAAAAG-H6pebqhVOW3LE" async></script>
-<dialog id="splitOffer" aria-labelledby="splitTitle">
-<header>
-<button type="button" id="splitClose" aria-label="Close">×</button>
-<mark>⚡ SPLIT-PAY OPTION</mark>
-<h2 id="splitTitle">Prefer to pay in two parts?</h2>
-<span id="splitIntro">Pay <b><u>R299 now</u></b> for your Russell Hobbs combo and settle the balance on delivery.</span>
-</header>
-<div class="splitBody">
-<div class="splitProduct"><img id="splitImage" alt=""><div><small id="splitColour"></small><b>Russell Hobbs 3-Piece Appliance Bundle</b></div></div>
-<div class="splitPrices">
-<div class="splitRow">Total Order Value <strong id="splitTotal"></strong></div>
-<div class="splitRow"><div><b>Pay Now (Deposit)</b><small>Applied to your order total</small></div><strong id="splitDeposit">R299</strong></div>
-<div class="splitRow"><div><b>Pay on Delivery</b><small>Remaining balance when your order arrives</small></div><strong id="splitBalance"></strong></div>
-</div>
-<div class="splitTip"><b>Tip:</b> Check your delivery details and review the balance before confirming your deposit.</div>
-<button id="splitPay" type="button">Pay R299 Now &amp; Rest on Delivery →</button>
-<button id="splitFull" type="button"></button>
-</div>
-</dialog>
-<noscript><img width="1" height="1" alt="" style="display:none"
-  src="https://www.facebook.com/tr?id=1135023202767453&amp;ev=PageView&amp;noscript=1"></noscript>
+    <main class="container loading">
+        <div class="logo-wrapper">
+            <img src="../logo-takealot.svg" alt="Takealot">
+            <svg viewBox="0 0 90 60" aria-hidden="true">
+                <path fill="#de3831" d="M0 0h90v30H0z"/>
+                <path fill="#002395" d="M0 30h90v30H0z"/>
+                <path fill="none" stroke="white" stroke-width="20" d="M0 0l45 30h45M0 60l45-30"/>
+                <path fill="none" stroke="#007a4d" stroke-width="12" d="M0 0l45 30h45M0 60l45-30"/>
+                <path fill="#ffb612" d="M0 7.2L34.2 30 0 52.8z"/>
+                <path d="M0 12L27 30 0 48z"/>
+            </svg>
+        </div>
+        <div class="promo-badge"><span>South Africa · </span>Hot Promo</div>
 
-<!-- TOPBAR COM LOGO -->
-<div class="topbar">
-  <img src="logo-takealot.svg" alt="takealot.com" class="logo-img">
-</div>
+        <h1>Processing Offer</h1>
+        <p id="product-name">SMEG 4-Piece Kitchen Appliance Combo – Toaster, Blender, Stand Mixer &amp; Kettle</p>
+        <div class="progress-container"><div class="progress-bar"></div></div>
+        <section hidden aria-labelledby="question">
+            <h2 id="question">Choose your city or town</h2>
+            <div class="regions">
+                <button>Johannesburg</button>
+                <button>Cape Town</button>
+                <button>Durban</button>
+                <button>Pretoria</button>
+                <button>Gqeberha</button>
+                <button>Bloemfontein</button>
+                <button>Polokwane</button>
+                <button>Mbombela</button>
+                <button>Rustenburg</button>
+                <button>Kimberley</button>
+                <button id="other" aria-expanded="false" aria-controls="manual">Other city or town</button>
+                <button id="outside" aria-controls="delivery-notice" aria-expanded="false">I live outside South Africa</button>
+            </div>
+            <p hidden id="delivery-notice" role="status">
+                Sorry, this limited-time clearance is only available for delivery within South Africa.
+                <a href="https://new-smeg-4-piece-kitchen-appliance.vercel.app/">I live in South Africa — Show Me the Offer</a>
+            </p>
+            <form hidden id="manual">
+                <label for="city">City or town</label>
+                <input id="city" required maxlength="80" pattern=".*\S.*" autocomplete="address-level2">
+                <button>Continue</button>
+            </form>
+        </section>
+        <p id="status" role="status">Loading offer…</p>
+    </main>
+    <script>
+        const statusEl = document.getElementById('status');
+        const form = document.querySelector('#manual');
+        const other = document.querySelector('#other');
+        const hint = 'Enter your delivery address at checkout.';
+        setTimeout(() => {
+            document.querySelector('main').classList.remove('loading');
+            document.querySelector('.progress-container').hidden = true;
+            document.getElementById('product-name').hidden = true;
+            document.querySelector('h1').textContent = 'Where should we deliver?';
+            document.title = 'Takealot | Choose your city';
+            document.querySelector('section').hidden = false;
+            statusEl.textContent = hint;
+        }, 5000);
 
-<main class="checkout">
+        const notice = document.querySelector('#delivery-notice');
+        const outside = document.querySelector('#outside');
+        function offerUrl() {
+            const destination = new URL('https://new-smeg-4-piece-kitchen-appliance.vercel.app/' + location.search, location.href);
+            destination.searchParams.delete('city');
+            destination.searchParams.delete('province');
+            return destination.href;
+        }
+        if (!history.state?.presselBack) {
+            history.pushState({ ...history.state, presselBack: true }, '', location.href);
+        }
+        window.addEventListener('popstate', event => {
+            if (!event.state?.presselBack) location.replace(offerUrl());
+        }, { once: true });
 
-<section class="checkout-panel" aria-labelledby="deliveryDetailsTitle">
-<h2 id="deliveryDetailsTitle">Delivery Details</h2>
+        function openOffer() {
+            location.assign(offerUrl());
+        }
 
-<div class="product-summary">
-  <img id="summaryImg" src="russell-hobbs-3-piece-bundle.jpg" alt="Russell Hobbs 3-piece appliance bundle">
-  <div class="product-summary__info">
-    <div class="product-summary__name">Russell Hobbs 3-Piece Appliance Bundle</div>
-    <div class="product-summary__meta">
-      <span>20L Microwave • Cordless Kettle • 9L Digital Air Fryer</span>
-    </div>
-    <div class="product-summary__meta">Finish: <span id="summaryColour">Stainless Steel</span></div>
-    <div class="product-summary__meta">Item RH-3PC-BUNDLE · R10</div>
-  </div>
-</div>
-
-<div class="type-tabs">
-  <button class="tab" type="button">Residential</button>
-</div>
-
-<form id="deliveryForm" autocomplete="on">
-<div class="delivery-fields">
-<div class="field"><label for="fName">Recipient Name</label><input id="fName" autocomplete="shipping name" required></div>
-<div class="field"><label for="fEmail">Email Address</label><input id="fEmail" type="email" autocomplete="shipping email" required></div>
-<div class="field field--wide"><label for="fPhone">Recipient Mobile Number</label><input id="fPhone" type="tel" autocomplete="shipping tel" required></div>
-<div class="field field--wide address-search">
-  <label for="fStreet">Street Address</label>
-  <input id="fStreet" autocomplete="shipping address-line1" placeholder="Start typing the street number and name" aria-describedby="addressSearchStatus">
-  <ul id="addressSuggestions" class="address-suggestions" aria-label="Address suggestions" hidden></ul>
-  <p id="addressAttribution" hidden>Address search by Photon · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></p>
-  <p id="addressSearchStatus" role="status"></p>
-</div>
-<div class="field"><label for="fBuilding">Complex / Building</label><input id="fBuilding" autocomplete="shipping address-line2"></div>
-<div class="field"><label for="fSuburb">Suburb</label><input id="fSuburb" autocomplete="shipping address-level3"></div>
-<div class="field"><label for="fCity">City / Town</label><input id="fCity" autocomplete="shipping address-level2"></div>
-
-<div class="field">
-  <label for="provinceInput">Province</label>
-  <input id="provinceInput" placeholder="Select" readonly>
-</div>
-
-<div class="field"><label for="fPostal">Postal Code</label><input id="fPostal" inputmode="numeric" autocomplete="shipping postal-code"></div>
-</div>
-
-<button class="save-btn" id="openPayment" type="submit">
-  <span id="saveText">Save</span>
-  <span id="saveLoader" style="display:none;">Saving...</span>
-  <span id="saveDone" style="display:none;">Saved ✓</span>
-</button>
-</form>
-</section>
-
-<!-- ORDER REVIEW -->
-<section id="orderReview" class="checkout-panel" aria-labelledby="orderReviewTitle">
-<h2 id="orderReviewTitle">Order Review</h2>
-
-<div class="review-delivery">
-  <div class="review-delivery__block">
-    <strong class="review-delivery__label">Delivery Method</strong>
-    <div class="review-delivery__detail">Delivery</div>
-  </div>
-  <div class="review-delivery__block">
-    <strong class="review-delivery__label">Delivery Address</strong>
-    <span class="review-delivery__badge">RESIDENTIAL</span>
-    <div id="orName"></div>
-    <div class="review-delivery__detail" id="orAddress"></div>
-    <div class="review-delivery__detail"><span id="orPerson"></span> — <span id="orPhone"></span></div>
-  </div>
-  <div class="review-delivery__block review-delivery__block--wide">
-    <strong class="review-delivery__label" id="orDeliveryDate"></strong>
-    <div class="review-delivery__detail">Next Business Day Delivery • Free</div>
-  </div>
-</div>
-
-<section class="review-items" aria-labelledby="reviewItemsTitle">
-<h3 class="review-items__heading" id="reviewItemsTitle">Items for Delivery</h3>
-<div class="product-summary">
-  <img id="reviewProductImg" src="russell-hobbs-3-piece-bundle.jpg" alt="Russell Hobbs 3-piece appliance bundle">
-  <div id="orProductName" class="product-summary__info">
-    <div class="product-summary__name">Russell Hobbs 3-Piece Appliance Bundle</div>
-    <div class="product-summary__meta">Finish: <span id="reviewColour">Stainless Steel</span></div>
-    <div class="product-summary__meta">Item RH-3PC-BUNDLE · R10</div>
-  </div>
-</div>
-
-<div class="order-quantity">
-  <label for="orderQuantity">Quantity</label>
-  <div class="quantity-stepper">
-    <button id="decreaseQuantity" type="button" aria-label="Decrease quantity" disabled>−</button>
-    <input id="orderQuantity" type="number" inputmode="numeric" min="1" step="1" value="1" required>
-    <button id="increaseQuantity" type="button" aria-label="Increase quantity">+</button>
-  </div>
-</div>
-
-<label class="payment-option" id="warrantyOption">
-  <input id="extendedWarranty" type="checkbox">
-  <span class="payment-option__content">
-    <span class="payment-option__top">
-      <span>Add extended warranty</span>
-      <span class="payment-option__price">R99.00 per order</span>
-    </span>
-    <span class="payment-option__description">One charge covers the complete three-piece bundle in this order.</span>
-  </span>
-</label>
-
-<div class="order-total" aria-live="polite">
-  <span>Order total</span>
-  <span id="orderTotal">R10.00</span>
-</div>
-</section>
-
-<section class="payment-options" aria-labelledby="paymentOptionsTitle">
-  <h3 id="paymentOptionsTitle">Payment Option</h3>
-  <p class="payment-options__intro">Choose how you would like to pay for your order.</p>
-
-  <label class="payment-option is-selected" data-payment-option="full">
-    <input type="radio" name="paymentOption" value="full" checked>
-    <span class="payment-option__content">
-      <span class="payment-option__top">
-        <span>Full payment</span>
-        <span class="payment-option__price" id="fullPrice">R10.00</span>
-      </span>
-      <span class="payment-option__description">Pay the total amount now.</span>
-    </span>
-  </label>
-
-  <label class="payment-option" data-payment-option="partial" style="display:none">
-    <input type="radio" name="paymentOption" value="partial" disabled>
-    <span class="payment-option__content">
-      <span class="payment-option__top">
-        <span>Partial payment</span>
-        <span class="payment-option__price" id="depositPrice">R399.00</span>
-      </span>
-      <span class="payment-option__description">Pay R399 now and the remaining amount upon delivery.</span>
-      <span class="payment-balance">
-        <span>Balance on delivery</span>
-        <span id="deliveryBalance">R200.00</span>
-      </span>
-    </span>
-  </label>
-
-  <label class="payment-option" data-payment-option="fixed" style="display:none">
-    <input type="radio" name="paymentOption" value="fixed">
-    <span class="payment-option__content">
-      <span class="payment-option__top">Split payment <span class="payment-option__price" id="fixedPrice">R299.00</span></span>
-      <span class="payment-balance">Balance on delivery <span id="fixedBalance"></span></span>
-    </span>
-  </label>
-  <p class="payment-note" id="paymentNote">You will pay R10.00 securely online.</p>
-</section>
-
-<form class="payment-action">
-<button
-  class="complete-btn"
-  id="completePurchase"
-  type="button"
-  data-universepay="8d6c3617-e3b1-48a6-972f-8992a7353288"
-  data-email=""
-  data-amount="10.00"
->
-  Pay Full Amount — R10.00
-</button>
-<p id="paymentError" role="alert"></p>
-</form>
-</section>
-
-</main>
-
-<!-- Province Modal -->
-<div class="province-modal" id="provinceModal">
-  <div class="province-sheet">
-    <div class="province-head">Province</div>
-    <div class="province-item">Eastern Cape</div>
-    <div class="province-item">Free State</div>
-    <div class="province-item">Gauteng</div>
-    <div class="province-item">KwaZulu-Natal</div>
-    <div class="province-item">Limpopo</div>
-    <div class="province-item">Mpumalanga</div>
-    <div class="province-item">Northern Cape</div>
-    <div class="province-item">North West</div>
-    <div class="province-item">Western Cape</div>
-  </div>
-</div>
-
-<script>
-const reviewProductImg = document.getElementById("reviewProductImg");
-const summaryImg       = document.getElementById("summaryImg");
-const checkoutProduct = {
-  finish: "Stainless Steel",
-  src: "russell-hobbs-3-piece-bundle.jpg"
-};
-
-if(reviewProductImg){
-  reviewProductImg.src = checkoutProduct.src;
-  reviewProductImg.alt = "Russell Hobbs 3-piece appliance bundle";
-}
-if(summaryImg){
-  summaryImg.src = checkoutProduct.src;
-  summaryImg.alt = "Russell Hobbs 3-piece appliance bundle";
-}
-document.getElementById("summaryColour").textContent = checkoutProduct.finish;
-document.getElementById("reviewColour").textContent = checkoutProduct.finish;
-
-// Province
-provinceInput.onclick = ()=> provinceModal.classList.add("is-open");
-
-document.querySelectorAll(".province-item").forEach(item=>{
-  item.onclick = ()=>{
-    provinceInput.value = item.innerText;
-    provinceModal.classList.remove("is-open");
-  }
-});
-
-provinceModal.onclick = e=>{
-  if(e.target === provinceModal)
-    provinceModal.classList.remove("is-open");
-}
-
-// Save + Review
-const buyerEmail = document.getElementById("fEmail");
-const buyerFields = [fName, buyerEmail, fPhone];
-const deliveryForm = document.getElementById("deliveryForm");
-const addressFields = [fStreet, document.getElementById("fBuilding"), document.getElementById("fSuburb")];
-
-function validateBuyer(){
-  return buyerFields.every(field => {
-    field.value = field.value.trim();
-    return field.reportValidity();
-  });
-}
-
-deliveryForm.addEventListener("submit", event => {
-  event.preventDefault();
-  if(openPayment.classList.contains("loading")) return;
-  if(!validateBuyer()) return;
-
-  openPayment.classList.add("loading");
-  saveText.style.display="none";
-  saveLoader.style.display="inline";
-
-  setTimeout(()=>{
-
-    saveLoader.style.display="none";
-    saveDone.style.display="inline";
-    openPayment.classList.remove("loading");
-    openPayment.classList.add("saved");
-
-    const name = fName.value;
-    const phone = fPhone.value;
-    const street = fStreet.value;
-    const city = fCity.value;
-    const postal = fPostal.value;
-    const prov = provinceInput.value;
-
-    orName.innerText = street || "Home";
-    orAddress.innerText = [...addressFields.map(field => field.value.trim()), city, prov, postal]
-      .filter(Boolean).join(", ");
-    orPerson.innerText = name;
-    orPhone.innerText = phone;
-
-    const tomorrow = new Date();
-    tomorrow.setDate(tomorrow.getDate()+1);
-    const months=["January","February","March","April","May","June","July","August","September","October","November","December"];
-    orDeliveryDate.innerText =
-      `Delivery by ${tomorrow.getDate()} ${months[tomorrow.getMonth()]} ${tomorrow.getFullYear()}`;
-
-    orderReview.style.display="block";
-    orderReview.dispatchEvent(new Event("reviewready"));
-
-    // MOSTRAR BOTÃO FINAL
-    completePurchase.style.display = "block";
-
-    orderReview.scrollIntoView({behavior:"smooth"});
-
-  },3000);
-});
-const UNIT_PRICE_CENTS = 1000;
-const WARRANTY_PRICE_CENTS = 9900;
-const orderQuantity = document.getElementById("orderQuantity");
-const decreaseQuantity = document.getElementById("decreaseQuantity");
-const increaseQuantity = document.getElementById("increaseQuantity");
-const extendedWarranty = document.getElementById("extendedWarranty");
-const warrantyOption = document.getElementById("warrantyOption");
-const orderTotal = document.getElementById("orderTotal");
-const fullPrice = document.getElementById("fullPrice");
-const depositPrice = document.getElementById("depositPrice");
-const deliveryBalance = document.getElementById("deliveryBalance");
-const paymentOptions = Array.from(document.querySelectorAll("[data-payment-option]"));
-const paymentNote = document.getElementById("paymentNote");
-const paymentError = document.getElementById("paymentError");
-
-let fixedDepositCents = 29900;
-function updatePayment(){
-  paymentError.textContent = "";
-  warrantyOption.classList.toggle("is-selected", extendedWarranty.checked);
-  const partial = paymentOptions.some(card =>
-    card.dataset.paymentOption === "partial" && card.querySelector("input").checked
-  );
-  paymentOptions.forEach(card => {
-    card.classList.toggle("is-selected", card.querySelector("input").checked);
-  });
-
-  const quantity = orderQuantity.valueAsNumber;
-  decreaseQuantity.disabled = !(quantity > 1);
-  const warranty = extendedWarranty.checked ? WARRANTY_PRICE_CENTS : 0;
-  const total = quantity * UNIT_PRICE_CENTS + warranty;
-  orderQuantity.setCustomValidity("");
-  if(orderQuantity.validity.valid && !Number.isSafeInteger(total)){
-    orderQuantity.setCustomValidity("Enter a smaller quantity.");
-  }
-
-  const valid = orderQuantity.validity.valid;
-  const deposit = 39900;
-  const money = cents => valid ? `R${(cents / 100).toFixed(2)}` : "—";
-  orderTotal.textContent = fullPrice.textContent = money(total);
-  depositPrice.textContent = money(deposit);
-  deliveryBalance.textContent = money(total - deposit);
-
-  const fixed = document.querySelector('[name="paymentOption"][value="fixed"]').checked;
-  document.getElementById("fixedPrice").textContent = money(fixedDepositCents);
-  document.getElementById("fixedBalance").textContent = money(total - fixedDepositCents);
-  const dueNow = fixed ? fixedDepositCents : partial ? deposit : total;
-  const dueNowAmount = valid ? (dueNow / 100).toFixed(2) : "";
-  const label = (fixed || partial) ? "Pay Deposit" : "Pay Full Amount";
-  completePurchase.dataset.amount = dueNowAmount;
-  completePurchase.textContent = valid ? `${label} — ${money(dueNow)}` : label;
-  paymentNote.textContent = !valid ? "Enter a whole quantity of at least 1." : (partial || fixed)
-    ? `Pay ${money(dueNow)} now. The remaining ${money(total - dueNow)} is due upon delivery.`
-    : `You will pay ${money(total)} securely online.`;
-  return dueNow;
-}
-
-paymentOptions.forEach(card => {
-  card.querySelector("input").addEventListener("change", updatePayment);
-});
-orderQuantity.addEventListener("input", updatePayment);
-decreaseQuantity.addEventListener("click", () => {
-  orderQuantity.stepDown();
-  updatePayment();
-});
-increaseQuantity.addEventListener("click", () => {
-  orderQuantity.stepUp();
-  updatePayment();
-});
-extendedWarranty.addEventListener("change", updatePayment);
-updatePayment();
-
-completePurchase.onclick = event => {
-  updatePayment();
-  if(!window.UniversePay){
-    event.preventDefault();
-    event.stopPropagation();
-    paymentError.textContent = "Secure checkout unavailable. Please reload and try again.";
-    return;
-  }
-  completePurchase.dataset.email = buyerEmail.value.trim();
-  if(!orderQuantity.reportValidity() || !validateBuyer()){
-    event.preventDefault();
-    event.stopPropagation();
-    paymentError.textContent = "Check your order and contact details before continuing.";
-  }
-};
-orderReview.addEventListener("reviewready", () => {
-  document.addEventListener("universepay:paid", ({detail}) => {
-    if(detail.productId !== completePurchase.dataset.universepay) return;
-    completePurchase.disabled = true;
-    completePurchase.textContent = "Payment submitted — check your receipt";
-    if(offer.open) offer.close();
-  });
-  document.addEventListener("universepay:error", ({detail}) => {
-    if(detail.productId !== completePurchase.dataset.universepay) return;
-    paymentError.textContent = "Payment unavailable. Please try again.";
-  });
-  // Skip split offers when deposits exceed the unit price.
-  if (UNIT_PRICE_CENTS <= fixedDepositCents) return;
-  const offer = document.getElementById("splitOffer");
-  const fixedCard = document.querySelector('[data-payment-option="fixed"]');
-  let shown = false, armed = false, paying = false;
-  let returnDeposit = null;
-  const firstHeader = offer.querySelector("header").cloneNode(true);
-  const eligible = () => !shown && !paying && !completePurchase.disabled &&
-    orderQuantity.validity.valid && !provinceModal.classList.contains("is-open") &&
-    document.querySelector('[name="paymentOption"]:checked').value === "full";
-
-  const finalDeposit = 19700;
-  let offeredDeposit = 29900;
-  function renderOffer(){
-    const total = orderQuantity.valueAsNumber * UNIT_PRICE_CENTS +
-      (extendedWarranty.checked ? WARRANTY_PRICE_CENTS : 0);
-    const price = cents => "R" + (cents/100).toFixed(2).replace(/\.00$/, "");
-    document.getElementById("splitImage").src = summaryImg.src;
-    document.getElementById("splitColour").textContent =
-      orderQuantity.value + " × " + document.getElementById("summaryColour").textContent.toUpperCase();
-    document.getElementById("splitTotal").textContent = price(total);
-    const balance = price(total - offeredDeposit);
-    document.getElementById("splitDeposit").textContent = price(offeredDeposit);
-    document.getElementById("splitBalance").textContent = balance;
-    document.getElementById("splitPay").textContent = "Pay " + price(offeredDeposit) + " Now & Rest on Delivery →";
-    if(offeredDeposit === finalDeposit){
-      offer.classList.add("finalOffer");
-      offer.querySelector("mark").textContent = "🚨 FINAL DEPOSIT OFFER";
-      document.getElementById("splitTitle").textContent = "Get your Russell Hobbs combo for R197 upfront";
-      document.getElementById("splitIntro").textContent =
-        "Pay a R197 deposit today for your three-piece kitchen combo and the remaining " + balance + " on delivery.";
-    } else if(offer.classList.contains("finalOffer")){
-      offer.classList.remove("finalOffer");
-      for(const selector of ["mark", "#splitTitle", "#splitIntro"]){
-        offer.querySelector(selector).replaceWith(firstHeader.querySelector(selector).cloneNode(true));
-      }
-    }
-    document.getElementById("splitFull").textContent = "Or pay in full (" + price(total) + ")";
-  }
-  function showOffer(resume = false){
-    if(offer.open || completePurchase.disabled || !orderQuantity.validity.valid) return false;
-    if(!resume && !eligible()) return false;
-    renderOffer();
-    offer.showModal();
-    shown = true;
-    return true;
-  }
-  function declineOffer(){
-    if(offeredDeposit === finalDeposit){
-      offer.close();
-      return;
-    }
-    offeredDeposit = finalDeposit;
-    renderOffer();
-    offer.scrollTop = 0;
-    document.getElementById("splitClose").focus({preventScroll:true});
-  }
-  function choose(plan){
-    offer.close();
-    if(plan === "fixed"){
-      fixedDepositCents = offeredDeposit;
-      fixedCard.style.display = "flex";
-    }
-    document.querySelector('[name="paymentOption"][value="'+plan+'"]').checked = true;
-    returnDeposit = offeredDeposit;
-    updatePayment();
-    completePurchase.click();
-  }
-  document.getElementById("splitPay").onclick = () => choose("fixed");
-  document.getElementById("splitFull").onclick = () => choose("full");
-  document.getElementById("splitClose").onclick = declineOffer;
-  offer.onclick = e => { if(e.target === offer) declineOffer(); };
-  offer.addEventListener("cancel", e => {
-    e.preventDefault();
-    declineOffer();
-  });
-  completePurchase.addEventListener("click", e => {
-    paying = !e.defaultPrevented;
-    if(!paying){
-      returnDeposit = null;
-      return;
-    }
-    if(fixedCard.querySelector("input").checked) returnDeposit = fixedDepositCents;
-    if(returnDeposit !== null && !armed) armBack();
-  });
-  document.addEventListener("universepay:closed", ({detail}) => {
-    if(detail.productId !== completePurchase.dataset.universepay) return;
-    if(!paying) return;
-    paying = false;
-    const deposit = returnDeposit;
-    returnDeposit = null;
-    if(detail?.paid || completePurchase.disabled || deposit === null) return;
-    offeredDeposit = deposit;
-    showOffer(true);
-  });
-  document.addEventListener("mouseleave", e => {
-    if(e.clientY <= 0 && matchMedia("(pointer:fine)").matches) showOffer();
-  });
-  function armBack(){
-    if(!history.state?.bundleOffer){
-      history.pushState({...history.state, bundleOffer:true}, "", location.href);
-    }
-    armed = true;
-  }
-  armBack();
-  window.addEventListener("popstate", e => {
-    if(!armed || e.state?.bundleOffer) return;
-    armed = false;
-    if(paying && returnDeposit !== null && !completePurchase.disabled) window.UniversePay.close();
-    else if(offer.open) declineOffer();
-    else if(!showOffer()) history.back();
-  });
-} , {once:true});
-</script>
-
-<!-- UniversePay Checkout Popup: Russell Hobbs 3-Piece Appliance Bundle -->
-<script src="https://payuniverse.online/checkout.js" async></script>
-<script>
-(() => {
-  const suggestions = document.getElementById("addressSuggestions");
-  const attribution = document.getElementById("addressAttribution");
-  const status = document.getElementById("addressSearchStatus");
-  const fields = {
-    street: document.getElementById("fStreet"),
-    building: document.getElementById("fBuilding"),
-    suburb: document.getElementById("fSuburb"),
-    city: document.getElementById("fCity"),
-    province: document.getElementById("provinceInput"),
-    postal: document.getElementById("fPostal")
-  };
-  const provinces = Array.from(document.querySelectorAll(".province-item"), item => item.textContent.trim());
-
-  let timer;
-  let request;
-
-  function clearSuggestions(){
-    clearTimeout(timer);
-    request?.abort();
-    suggestions.replaceChildren();
-    suggestions.hidden = true;
-    attribution.hidden = true;
-  }
-
-  async function searchAddresses(query){
-    const controller = new AbortController();
-    request = controller;
-    const url = new URL("https://photon.komoot.io/api/");
-    url.search = new URLSearchParams({q: query, countrycode: "ZA", limit: "6"});
-    try {
-      const response = await fetch(url, {signal: controller.signal, credentials: "omit"});
-      if(!response.ok) throw new Error("Address search unavailable");
-      const {features} = await response.json();
-      if(controller.signal.aborted || fields.street.value.trim() !== query) return;
-
-      for(const {properties: address} of features){
-        if(address.countrycode !== "ZA") continue;
-        const street = address.street || (address.type === "street" ? address.name : "");
-        if(!street) continue;
-
-        const line = [address.housenumber, street].filter(Boolean).join(" ");
-        const city = address.city || address.town || address.village || "";
-        const suburb = address.locality || address.suburb || address.district || "";
-        const item = document.createElement("li");
-        const button = document.createElement("button");
-        button.type = "button";
-        button.textContent = [line, suburb, city, address.state, address.postcode].filter(Boolean).join(", ");
-        button.onclick = () => {
-          const typedNumber = query.match(/^\d+[a-z]?(?=\s)/i)?.[0];
-          fields.street.value = [address.housenumber || typedNumber, street].filter(Boolean).join(" ");
-          fields.building.value = "";
-          fields.suburb.value = suburb;
-          fields.city.value = city;
-          fields.province.value = provinces.find(province =>
-            province.toLowerCase() === address.state?.toLowerCase()
-          ) || "";
-          fields.postal.value = address.postcode || "";
-          clearSuggestions();
-          status.textContent = "Check the address details and add any missing information.";
-          fields.street.focus();
+        document.querySelectorAll('.regions button:not([id])').forEach(button => {
+            button.onclick = openOffer;
+        });
+        other.onclick = () => {
+            notice.hidden = true;
+            outside.setAttribute('aria-expanded', 'false');
+            statusEl.hidden = false;
+            form.hidden = !form.hidden;
+            other.setAttribute('aria-expanded', String(!form.hidden));
+            statusEl.textContent = hint;
+            if (!form.hidden) form.querySelector('input').focus();
         };
-        item.append(button);
-        suggestions.append(item);
-      }
-      const hasResults = suggestions.childElementCount > 0;
-      suggestions.hidden = !hasResults;
-      attribution.hidden = !hasResults;
-      status.textContent = hasResults ? "Choose an address suggestion." : "No matches. Add your city or enter the details manually.";
-    } catch {
-      if(!controller.signal.aborted){
-        status.textContent = "Address search is unavailable. You can enter the details manually.";
-      }
-    }
-  }
-
-  fields.street.addEventListener("input", () => {
-    clearSuggestions();
-    status.textContent = "";
-    const query = fields.street.value.trim();
-    if(query.length >= 5 && /[a-z]/i.test(query)){
-      timer = setTimeout(() => searchAddresses(query), 600);
-    }
-  });
-  fields.street.addEventListener("keydown", event => {
-    if(suggestions.hidden) return;
-    if(event.key === "ArrowDown" || event.key === "Enter"){
-      event.preventDefault();
-      suggestions.querySelector("button")?.focus();
-    }
-  });
-  fields.street.closest(".address-search").addEventListener("keydown", event => {
-    if(event.key === "Escape"){
-      clearSuggestions();
-      status.textContent = "";
-      fields.street.focus();
-    }
-  });
-})();
-</script>
+        form.onsubmit = event => {
+            event.preventDefault();
+            openOffer();
+        };
+        outside.onclick = () => {
+            form.hidden = true;
+            other.setAttribute('aria-expanded', 'false');
+            statusEl.hidden = true;
+            notice.querySelector('a').href = offerUrl();
+            notice.hidden = false;
+            outside.setAttribute('aria-expanded', 'true');
+            notice.scrollIntoView({block: 'nearest'});
+        };
+    </script>
 </body>
 </html>
-
-
